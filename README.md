@@ -1,4 +1,4 @@
-# KrishiKart (कृषिकार्ट) — Direct Farmer-to-Buyer Marketplace
+# UzhavanKart (உழவன் கார்ட்) — Direct Farmer-to-Buyer Marketplace
 
 > **Zero Middleman Agriculture Marketplace**: A direct farmer-to-buyer e-commerce web platform for agricultural produce, foundation seeds, bio-inputs, fertilizers, tools, and heavy machinery & drone rentals.
 
@@ -12,9 +12,9 @@
 
 ## 🌾 Project Overview
 
-**KrishiKart** is built to solve India's severe agricultural supply chain problem where 4 layers of middlemen and commission agents (APMC Arhtiyas, village aggregators, wholesalers) extract up to 45% of crop value while delaying transit. 
+**UzhavanKart** is built to solve India's severe agricultural supply chain problem where 4 layers of middlemen and commission agents (APMC Arhtiyas, village aggregators, wholesalers) extract up to 45% of crop value while delaying transit. 
 
-KrishiKart delivers:
+UzhavanKart delivers:
 1. **0% Middleman Commission**: Farmers set their selling price directly and retain 100% of the realization.
 2. **Tri-Mode Listings**: Every item supports **BUY** (retail), **RENT** (tractors, rotavators, spraying drones with driver), and **BULK** (wholesale slab tiers + RFQ quote negotiation).
 3. **Four Role-Based Personas & Dashboards**:
@@ -105,7 +105,7 @@ sasi WAD project/
 │   │   ├── ShopkeeperDashboardPage.tsx # B2B wholesale: RFQ negotiations, Invoices, Slab tiers
 │   │   ├── AdminDashboardPage.tsx    # Moderation queue, Seller KYC verification, GMV stats
 │   │   ├── ProfilePage.tsx           # Kisan ID, contact credentials, saved address book
-│   │   └── AboutPage.tsx             # Supply chain comparison: Traditional APMC vs KrishiKart
+│   │   └── AboutPage.tsx             # Supply chain comparison: Traditional APMC vs UzhavanKart
 │   ├── types/
 │   │   └── index.ts                  # Strict TypeScript interfaces (Product, Order, Rental, Quote, etc.)
 │   ├── data/
